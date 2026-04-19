@@ -1,0 +1,14 @@
+# 📖 .gitignore
+# This file tells GitHub: "ignore these files, don't upload them"
+# Think of it like saying "don't take photos of my secret diary"
+
+# Don't upload our secret diary
+.env
+
+# Don't upload node_modules (it's HUGE — 100MB+)
+# Anyone can recreate it with "npm install"
+# It's like: don't upload the IKEA furniture, just share the instruction manual
+node_modules/
+
+# Mac creates this file automatically — we don't need it
+.DS_Store
