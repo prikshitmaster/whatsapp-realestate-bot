@@ -30,7 +30,7 @@ app.use(express.urlencoded({ extended: false }));
 
 // ── ROUTES ───────────────────────────────────────────────────
 // 🧒 Connect our webhook routes
-// All requests to /webhook → go to webhookRoutes
+// All requests to /webhook → go to webhookRoutess
 app.use('/webhook', webhookRoutes);
 
 // 🧒 Home route — just to check server is alive
