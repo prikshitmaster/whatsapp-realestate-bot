@@ -1,0 +1,74 @@
+[
+  {
+    "id": "PROP001",
+    "name": "Shanti Residency",
+    "location": "Bopal, Ahmedabad",
+    "type": "2BHK",
+    "priceRange": "25-35 Lakh",
+    "minPrice": 2500000,
+    "maxPrice": 3500000,
+    "amenities": ["Parking", "Lift", "Garden"],
+    "link": "https://example.com/shanti-residency",
+    "image": "https://example.com/img/shanti.jpg"
+  },
+  {
+    "id": "PROP002",
+    "name": "Green Valley Homes",
+    "location": "Satellite, Ahmedabad",
+    "type": "2BHK",
+    "priceRange": "35-50 Lakh",
+    "minPrice": 3500000,
+    "maxPrice": 5000000,
+    "amenities": ["Swimming Pool", "Gym", "Parking"],
+    "link": "https://example.com/green-valley",
+    "image": "https://example.com/img/green.jpg"
+  },
+  {
+    "id": "PROP003",
+    "name": "Royal Heights",
+    "location": "Prahlad Nagar, Ahmedabad",
+    "type": "3BHK",
+    "priceRange": "50-70 Lakh",
+    "minPrice": 5000000,
+    "maxPrice": 7000000,
+    "amenities": ["Clubhouse", "Security", "Parking"],
+    "link": "https://example.com/royal-heights",
+    "image": "https://example.com/img/royal.jpg"
+  },
+  {
+    "id": "PROP004",
+    "name": "Sunrise Villa",
+    "location": "South Bopal, Ahmedabad",
+    "type": "3BHK",
+    "priceRange": "60-80 Lakh",
+    "minPrice": 6000000,
+    "maxPrice": 8000000,
+    "amenities": ["Private Garden", "Parking", "Security"],
+    "link": "https://example.com/sunrise-villa",
+    "image": "https://example.com/img/sunrise.jpg"
+  },
+  {
+    "id": "PROP005",
+    "name": "Diamond Bungalow",
+    "location": "Shilaj, Ahmedabad",
+    "type": "Villa",
+    "priceRange": "1.2-2 Crore",
+    "minPrice": 12000000,
+    "maxPrice": 20000000,
+    "amenities": ["Private Pool", "Garden", "3 Parking"],
+    "link": "https://example.com/diamond-bungalow",
+    "image": "https://example.com/img/diamond.jpg"
+  },
+  {
+    "id": "PROP006",
+    "name": "Harmony Apartments",
+    "location": "Gota, Ahmedabad",
+    "type": "2BHK",
+    "priceRange": "20-30 Lakh",
+    "minPrice": 2000000,
+    "maxPrice": 3000000,
+    "amenities": ["Parking", "Garden"],
+    "link": "https://example.com/harmony",
+    "image": "https://example.com/img/harmony.jpg"
+  }
+]
